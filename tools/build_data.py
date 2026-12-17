@@ -5,10 +5,14 @@ Stáhne a připraví data pro hru:
   - ČÚZK DMR 5G (výškový model terénu)
 
 Výstup: data/map.json + data/heights.bin
+Surová stažená data: data/raw/ (osm.xml, dmr5g_*.tif + .json)
 
 Spuštění (z kořene repa):
-    python3 tools/build_data.py            # použije cache, pokud existuje
-    python3 tools/build_data.py --refresh  # stáhne vše znovu
+    python3 tools/build_data.py            # použije data/raw, pokud existují
+    python3 tools/build_data.py --refresh  # stáhne vše znovu do data/raw
+
+Závislosti: Python 3.10+, numpy, Pillow (pip install numpy pillow)
+Podrobný popis viz HANDOFF.md.
 """
 import json, math, os, random, struct, sys, urllib.request
 import xml.etree.ElementTree as ET
@@ -17,7 +21,7 @@ import numpy as np
 from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CACHE = os.path.join(ROOT, "tools", "cache")
+CACHE = os.path.join(ROOT, "data", "raw")
 OUT = os.path.join(ROOT, "data")
 
 # Herní výřez: Šumice + pole kolem (WGS84)

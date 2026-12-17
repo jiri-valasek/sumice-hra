@@ -1,0 +1,18 @@
+{
+  "width_px": 658,
+  "height_px": 613,
+  "meters_per_px_x": 5.0029,
+  "meters_per_px_z": 4.9973,
+  "min_elevation_m_asl": 213.0,
+  "scale_m_per_unit": 0.01,
+  "formula": "nadmořská výška [m] = min_elevation_m_asl + hodnota_pixelu * scale_m_per_unit",
+  "row0": "sever (LAT_MAX)",
+  "col0": "západ (LON_MIN)",
+  "bbox_wgs84": {
+    "lon_min": 17.7,
+    "lon_max": 17.745,
+    "lat_min": 49.021,
+    "lat_max": 49.0485
+  },
+  "note": "Terén je už upravený pro hru: zahlazený, srovnaný pod silnicemi a domy, s vyhloubenými koryty a rybníky. Surový výškopis ČÚZK je v data/raw/dmr5g_*.tif."
+}

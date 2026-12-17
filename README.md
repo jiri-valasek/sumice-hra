@@ -67,3 +67,7 @@ Kostel, obecní úřad, základní škola, mateřská škola, válcový mlýn a 
 
 Mapová data © přispěvatelé [OpenStreetMap](https://www.openstreetmap.org/copyright) (ODbL).
 Výškopis © [ČÚZK](https://geoportal.cuzk.cz) (DMR 5G, otevřená data).
+
+## Předání dat dalším projektům
+
+Podrobný popis dat, zdrojů, projekce a ručních úprav je v [HANDOFF.md](HANDOFF.md). Surová data jsou v `data/raw/`, exporty (GeoJSON, výšková mapa) v `data/export/`.
